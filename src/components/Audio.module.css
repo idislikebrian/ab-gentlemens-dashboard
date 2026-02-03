@@ -1,0 +1,33 @@
+.wrapper {
+  position: relative;
+}
+
+.wrapper audio {
+  display: none;
+}
+
+.muteButton {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transition: opacity 0.3s ease;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: auto !important;
+  z-index: 999999;
+  background: red;
+  color: white;
+}
+
+
+.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
